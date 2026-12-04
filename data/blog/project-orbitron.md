@@ -17,9 +17,9 @@ Now, this project consisted of two major goals upon start:
 
 This article will showcase my vehicle prototype Orbitron along with a short story behind the building scene. Then, I'll introduce you to the highlight: a clever algorithm I built to control Orbitron seamlessly.
 
-You can also check out this **[maker portfolio video](https://youtu.be/WXjisSnfGTI)** I made for my college application or checkout the **[github repo](https://github.com/tylertaewook/project-orbitron)** containing the full code.
+You can also check out this **[maker portfolio video](https://youtu.be/DX86QDFtLzM)** I made for my college application or checkout the **[github repo](https://github.com/tylertaewook/project-orbitron)** containing the full code.
 
-[![https://dev-to-uploads.s3.amazonaws.com/uploads/articles/njfaaykq0a4e6md4yr20.png](http://img.youtube.com/vi/WXjisSnfGTI/0.jpg)](http://www.youtube.com/watch?v=WXjisSnfGTI 'Maker Portfolio')
+[![https://dev-to-uploads.s3.amazonaws.com/uploads/articles/njfaaykq0a4e6md4yr20.png](http://img.youtube.com/vi/DX86QDFtLzM/0.jpg)](http://www.youtube.com/watch?v=DX86QDFtLzM 'Maker Portfolio')
 
 # Orbitron
 
